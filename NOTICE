@@ -1,0 +1,12 @@
+Iris: System One decisions over visual candidates
+Copyright 2026 Fengxin Li
+
+This repository is a derivative work of Jeva (https://github.com/LiQiiiii/Jeva),
+"Jeva: System One Models from First Principles", Copyright 2026 Qi Li and Xinchao Wang,
+licensed under the Apache License 2.0. The decision module (src/iris/_runtime/matrix_decision.py,
+layers.py, cache.py), the evaluation protocol and the training loop are taken from Jeva with
+modifications; the multimodal encoder, segment/media handling and data converters are new.
+
+The code is licensed under Apache License 2.0. The license does not relicense model weights,
+upstream datasets (OneJev-Data, Mind2Web, Jeva-4B), or third-party dependencies; consult their
+respective notices and provenance.
