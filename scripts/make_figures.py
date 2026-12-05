@@ -94,7 +94,7 @@ CURVE_SERIES = [  # label, sweep prefix, rerun name (bootstrap_listwise.py, per-
     ("full feedback (reference)", "A-{part}-full", "{part}-full", "#4D4D4D", (0, (6, 3)), "o"),
     ("bandit, $-\\log(1-q_{\\hat y})$", "A-{part}-bandit", "{part}-bandit", "#eb6834", "-", "s"),
     ("bandit + MSR", "A-{part}-bandit-ips", "{part}-ips", "#1baf7a", (0, (2, 2)), "^"),
-    ("bandit, flat target (fix)", "N-{part}-bandit-flat", "{part}-flat", "#2a78d6", "-", "D"),
+    ("bandit, flat target", "N-{part}-bandit-flat", "{part}-flat", "#2a78d6", "-", "D"),
 ]
 
 
@@ -242,7 +242,7 @@ def trade(args, out: Path) -> None:
         ax.axvline(0, color="#9a9a9a", linewidth=1.2, linestyle=":", zorder=0)
         ax.grid(axis="y", color="#e6e6e6", linewidth=0.8); ax.set_axisbelow(True)
     axes[0].set_ylabel("flip rate minus unlikelihood (points)", fontsize=9)
-    fig.supxlabel("right-only growth at $b^*$ (relative to gold)", fontsize=9, y=0.02)
+    fig.supxlabel("right-only response at $b^*$ (relative to gold)", fontsize=9, y=0.02)
     fig.subplots_adjust(left=0.105, right=0.99, bottom=0.22, top=0.70, wspace=0.45)
     out.mkdir(parents=True, exist_ok=True)
     fig.savefig(out / "fig_trade.pdf", dpi=300); fig.savefig(out / "fig_trade.png", dpi=150)
