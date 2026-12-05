@@ -36,7 +36,7 @@ whose package is included as `src/iris`; the paper's findings do not depend on i
 ## Cached inputs and results
 
 The exported judge inputs (`results/head_inputs/`) and every run's result file (`results/online/`) are released as a
-data record linked here [Zenodo DOI to be added]; with them, every table can be recomputed without running a judge
+Zenodo record (https://doi.org/10.5281/zenodo.24868813); extract the archives in the repository root.  With them, every table can be recomputed without running a judge
 (skip the export rows below).
 
 ## Pipeline
@@ -61,7 +61,7 @@ data record linked here [Zenodo DOI to be added]; with them, every table can be 
 | temperature at matched update scale | `bash scripts/run_scale_controls.sh temperature`; `bash scripts/run_scale_controls.sh mf` |
 | flip rate under random candidate orders | `bash scripts/run_scale_controls.sh perm-export`; `bash scripts/run_scale_controls.sh perm` |
 | natural-frequency replay (first version) | `bash scripts/run_review_checks.sh replay`; `bash scripts/run_scale_controls.sh replay`; `bash scripts/run_moviereplay_seed_extension.sh` |
-| natural-frequency replay, all judges and parts, six seeds, random orders | `bash scripts/run_replay_extension.sh` (plan: `docs/replay-extension-preregistration.md`) |
+| natural-frequency replay, all judges and parts, six seeds, random orders | `bash scripts/run_replay_extension.sh` (plan: `docs/replay-extension-preregistration.md`); tables: `python3 scripts/replay_extension_tables.py --out figures` |
 | extra seeds for the balanced comparisons | `bash scripts/run_review_checks.sh seeds`; `python3 scripts/seed_level_check.py` |
 | figures | `python3 scripts/make_figures.py --only curves trade --out figures` (`trade` reads `results/online/stability-spectrum/*.json` from `stability_analysis.py`) |
 
